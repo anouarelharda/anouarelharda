@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img alt="GitHub stats: 55 commits, 0 pull requests, 0 issues, 0 stars, 14 repos, 1 followers" src="./profile/cards/stats-light.svg" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/stats-dark.svg"><img alt="GitHub stats: 56 commits, 0 pull requests, 0 issues, 0 stars, 14 repos, 1 followers" src="./profile/cards/stats-light.svg" width="49%"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/languages-dark.svg"><img alt="Languages: C 97%, Makefile 1%, Tcl 1%, Assembly 0%, Other 1%" src="./profile/cards/languages-light.svg" width="49%"></picture>
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img alt="Contributions: 1057 in the last year, current streak 7 days, longest streak 14 days" src="./profile/cards/streak-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/streak-dark.svg"><img alt="Contributions: 1058 in the last year, current streak 7 days, longest streak 14 days" src="./profile/cards/streak-light.svg" width="100%"></picture>
 </p>
 
 <p align="center">
