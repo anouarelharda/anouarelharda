@@ -12,7 +12,7 @@
 
   "about": [
     { "message": "working on Suitehold, a full-stack side project", "date": "today" },
-    { "message": "learning RTOS and Edge AI", "date": "this week" },
+    { "message": "learning deep concepts in Rust and embedded Rust", "date": "this week" },
     { "message": "shipped a low-cost optical turbidimeter prototype at IFREMER", "date": "2025" },
     { "message": "started the embedded systems engineering degree at ENIB", "date": "2023" }
   ],

@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg"><img alt="About: working on Suitehold, a full-stack side project (today); learning RTOS and Edge AI (this week); shipped a low-cost optical turbidimeter prototype at IFREMER (2025); started the embedded systems engineering degree at ENIB (2023)" src="./profile/cards/about-light.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./profile/cards/about-dark.svg"><img alt="About: working on Suitehold, a full-stack side project (today); learning deep concepts in Rust and embedded Rust (this week); shipped a low-cost optical turbidimeter prototype at IFREMER (2025); started the embedded systems engineering degree at ENIB (2023)" src="./profile/cards/about-light.svg" width="100%"></picture>
 </p>
 
 <p align="center">
