@@ -3,52 +3,52 @@
 @font-face{font-family:'JBM';font-weight:400;src:url(data:font/woff2;base64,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) format('woff2')}
 @font-face{font-family:'JBM';font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAQ0ABAAAAAAB9AAAAPZAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbHhwoBmA/U1RBVEwATBEICoRwhBQLEgABNgIkAxIEIAWEJgcgDAcbSAZRlC/K/WRfHNjG9IZqMAygZFmyIV478WIfMYIPvl7xh1nw/7jWe+5LlpICEHqyMy3PFiWQqiaU1QyS2H0Y0svLAyqgpIKfvi/MFVoxducELkNnIg5uL7aMw8C9/i/zL2xzozNbYgGHEIq6H6J/f6pmLII8jHiMQ2M+SvTfpySdg9ak9rxXo9I6r1C1IBUtaV0muHXQ3aRgXV0dATUAAEMIhxAQaKEFTZhUWgsoeIBqAAgIdNKJDdzL27XQAlgAU/Z5W2J3kQPLshyA6eywVhGbMQCDEq5enJw2AHAefWzriqqnmL8k9WiDzv0XsE72GrSRQ4giBjRgQAe2c7MOIsDWk5uQ2ogGPA5hqgOAAANQ3u4CWwKwHwAMcEADDgENeIaAQBHD6GugteAD+hhgLeerfuqx89XLCAAAEKpGbQCKANQBAbgPeQDAf/htqGXsWb9erRqxRvuFmSuNGJWOkLUm4cWLWH5UUOie3EXlkEImJH1t5s9bxRMcY9mU6qD650vMkScXhpMlhIxIeGDds2eoONSEJbmg6DF0BEtyZCmVS9e2qGlbFE8t3BZO07oWZ6rUcFJJZMlZt0CLo4/UVA1tjhuo99razBfFMz1CTq+OmtCW16TGgtgljfjiGZL7I0ytkzeVVhkblLNRwakRITXlfZSy3pYONVTVu3o7BclpTQU+bVg2FpYzHfjpH1QKRJSMtiA032tQ+hUYHvno5TFykENtYzQUFZdpa9WBreYqfO5gwLlfYJjF011Wl0+VM1tLSypNjQagq2hsKONs2jf3h/Yf7YeDxm3ZQRi1QIslyrOTs0Mz3Soo1JSG843oZ2xy7CdquuNuPPI8PeP8H4KBWsv1vy5OHPdsmHYtYGo171KyvhB+EfhwOHgAQqnqXhWxfhArjELrYwpia1Hv96s+wuq+PQB59HiLLETTG4HCJC9Q9tmFAgAgwAb5xRt671bXHvG/6NwnwJvHF04CvHn98M/3CF623H0h5DEABL8gtiUDyuvuAMF9PNkSmiUaL8wENbLkQ4Aix1HkKvKTL3MYEMngkC8Bd/GxANHCPTCK3AXHIPvA08kayNHMJDVPB+00gho0gjxF7kJtahCeozoEYB4rMzmLIpCciZ5SAzU9LR2omBqUzUFOz8KpjJWFVYRxrExU6qk5OOlZWXjrp5d++uq7MPLmkvf0VBzOTWNFqx7oWctvP5nDyqaX4ykmpv30CUgbCxqMepULkjkcvGqgplxaGssFLspYOSZhlwIhRptFkvX26Gb6wW4XhUjrv3dd1AGbRj0xC+FwjVUnFojOm6l6F/1hAAA=) format('woff2')}
 text{font-family:'JBM',ui-monospace,monospace}
-.a{transform-box:fill-box;transform-origin:center;animation-duration:12s;animation-timing-function:ease-out;animation-iteration-count:infinite}
-@keyframes k0{0%{opacity:0;transform:translateY(-90px)}2.5%{opacity:0;transform:translateY(-90px)}4.4%{opacity:1;transform:translateY(3px)}5.42%{opacity:1;transform:translateY(0)}90.83%{opacity:1;transform:translateY(0)}95.83%{opacity:0;transform:translateY(-90px)}100%{opacity:0;transform:translateY(-90px)}}.k0{animation-name:k0}
-@keyframes k1{0%{opacity:0;transform:translateY(-90px)}3.75%{opacity:0;transform:translateY(-90px)}5.65%{opacity:1;transform:translateY(3px)}6.67%{opacity:1;transform:translateY(0)}90.83%{opacity:1;transform:translateY(0)}95.83%{opacity:0;transform:translateY(-90px)}100%{opacity:0;transform:translateY(-90px)}}.k1{animation-name:k1}
-@keyframes k2{0%{opacity:0;transform:translateY(-90px)}5%{opacity:0;transform:translateY(-90px)}6.9%{opacity:1;transform:translateY(3px)}7.92%{opacity:1;transform:translateY(0)}90.83%{opacity:1;transform:translateY(0)}95.83%{opacity:0;transform:translateY(-90px)}100%{opacity:0;transform:translateY(-90px)}}.k2{animation-name:k2}
-@keyframes k3{0%{opacity:0;transform:translateY(-90px)}5.83%{opacity:0;transform:translateY(-90px)}7.73%{opacity:1;transform:translateY(3px)}8.75%{opacity:1;transform:translateY(0)}90.83%{opacity:1;transform:translateY(0)}95.83%{opacity:0;transform:translateY(-90px)}100%{opacity:0;transform:translateY(-90px)}}.k3{animation-name:k3}
-@keyframes k4{0%{opacity:0;transform:translateY(-90px)}7.08%{opacity:0;transform:translateY(-90px)}8.98%{opacity:1;transform:translateY(3px)}10%{opacity:1;transform:translateY(0)}90.83%{opacity:1;transform:translateY(0)}95.83%{opacity:0;transform:translateY(-90px)}100%{opacity:0;transform:translateY(-90px)}}.k4{animation-name:k4}
-@keyframes k5{0%{opacity:0;transform:translateY(-90px)}8.33%{opacity:0;transform:translateY(-90px)}10.23%{opacity:1;transform:translateY(3px)}11.25%{opacity:1;transform:translateY(0)}90.83%{opacity:1;transform:translateY(0)}95.83%{opacity:0;transform:translateY(-90px)}100%{opacity:0;transform:translateY(-90px)}}.k5{animation-name:k5}
-@keyframes k6{0%{opacity:0}11.25%{opacity:0}14.58%{opacity:1}90.83%{opacity:1}95.83%{opacity:0}100%{opacity:0}}.k6{animation-name:k6}
-@keyframes k7{0%{opacity:0}6.67%{opacity:0}10%{opacity:1}90.83%{opacity:1}95.83%{opacity:0}100%{opacity:0}}.k7{animation-name:k7}
-@keyframes k8{0%{opacity:0}9.17%{opacity:0}12.5%{opacity:1}90.83%{opacity:1}95.83%{opacity:0}100%{opacity:0}}.k8{animation-name:k8}
-@keyframes k9{0%{opacity:0}11.67%{opacity:0}15%{opacity:1}90.83%{opacity:1}95.83%{opacity:0}100%{opacity:0}}.k9{animation-name:k9}
-@keyframes k10{0%{opacity:0;transform:translateY(-90px)}12.5%{opacity:0;transform:translateY(-90px)}14.4%{opacity:1;transform:translateY(3px)}15.42%{opacity:1;transform:translateY(0)}90.83%{opacity:1;transform:translateY(0)}95.83%{opacity:0;transform:translateY(-90px)}100%{opacity:0;transform:translateY(-90px)}}.k10{animation-name:k10}
-@keyframes k11{0%{opacity:0;transform:translateY(-90px)}13.75%{opacity:0;transform:translateY(-90px)}15.65%{opacity:1;transform:translateY(3px)}16.67%{opacity:1;transform:translateY(0)}90.83%{opacity:1;transform:translateY(0)}95.83%{opacity:0;transform:translateY(-90px)}100%{opacity:0;transform:translateY(-90px)}}.k11{animation-name:k11}
-@keyframes k12{0%{opacity:0;transform:translateY(-90px)}15%{opacity:0;transform:translateY(-90px)}16.9%{opacity:1;transform:translateY(3px)}17.92%{opacity:1;transform:translateY(0)}90.83%{opacity:1;transform:translateY(0)}95.83%{opacity:0;transform:translateY(-90px)}100%{opacity:0;transform:translateY(-90px)}}.k12{animation-name:k12}
-@keyframes k13{0%{opacity:0;transform:translateY(-90px)}15.83%{opacity:0;transform:translateY(-90px)}17.73%{opacity:1;transform:translateY(3px)}18.75%{opacity:1;transform:translateY(0)}90.83%{opacity:1;transform:translateY(0)}95.83%{opacity:0;transform:translateY(-90px)}100%{opacity:0;transform:translateY(-90px)}}.k13{animation-name:k13}
-@keyframes k14{0%{opacity:0}18.75%{opacity:0}22.08%{opacity:1}90.83%{opacity:1}95.83%{opacity:0}100%{opacity:0}}.k14{animation-name:k14}
+.a{transform-box:fill-box;transform-origin:center;animation-duration:12s;animation-timing-function:ease-out;animation-iteration-count:1}
+@keyframes k0{0%{opacity:0;transform:translateY(-90px)}2.5%{opacity:0;transform:translateY(-90px)}4.4%{opacity:1;transform:translateY(3px)}5.42%{opacity:1;transform:translateY(0)}100%{opacity:1;transform:translateY(0)}}.k0{animation-name:k0}
+@keyframes k1{0%{opacity:0;transform:translateY(-90px)}3.75%{opacity:0;transform:translateY(-90px)}5.65%{opacity:1;transform:translateY(3px)}6.67%{opacity:1;transform:translateY(0)}100%{opacity:1;transform:translateY(0)}}.k1{animation-name:k1}
+@keyframes k2{0%{opacity:0;transform:translateY(-90px)}5%{opacity:0;transform:translateY(-90px)}6.9%{opacity:1;transform:translateY(3px)}7.92%{opacity:1;transform:translateY(0)}100%{opacity:1;transform:translateY(0)}}.k2{animation-name:k2}
+@keyframes k3{0%{opacity:0;transform:translateY(-90px)}5.83%{opacity:0;transform:translateY(-90px)}7.73%{opacity:1;transform:translateY(3px)}8.75%{opacity:1;transform:translateY(0)}100%{opacity:1;transform:translateY(0)}}.k3{animation-name:k3}
+@keyframes k4{0%{opacity:0;transform:translateY(-90px)}7.08%{opacity:0;transform:translateY(-90px)}8.98%{opacity:1;transform:translateY(3px)}10%{opacity:1;transform:translateY(0)}100%{opacity:1;transform:translateY(0)}}.k4{animation-name:k4}
+@keyframes k5{0%{opacity:0;transform:translateY(-90px)}8.33%{opacity:0;transform:translateY(-90px)}10.23%{opacity:1;transform:translateY(3px)}11.25%{opacity:1;transform:translateY(0)}100%{opacity:1;transform:translateY(0)}}.k5{animation-name:k5}
+@keyframes k6{0%{opacity:0}11.25%{opacity:0}14.58%{opacity:1}100%{opacity:1}}.k6{animation-name:k6}
+@keyframes k7{0%{opacity:0}6.67%{opacity:0}10%{opacity:1}100%{opacity:1}}.k7{animation-name:k7}
+@keyframes k8{0%{opacity:0}9.17%{opacity:0}12.5%{opacity:1}100%{opacity:1}}.k8{animation-name:k8}
+@keyframes k9{0%{opacity:0}11.67%{opacity:0}15%{opacity:1}100%{opacity:1}}.k9{animation-name:k9}
+@keyframes k10{0%{opacity:0;transform:translateY(-90px)}12.5%{opacity:0;transform:translateY(-90px)}14.4%{opacity:1;transform:translateY(3px)}15.42%{opacity:1;transform:translateY(0)}100%{opacity:1;transform:translateY(0)}}.k10{animation-name:k10}
+@keyframes k11{0%{opacity:0;transform:translateY(-90px)}13.75%{opacity:0;transform:translateY(-90px)}15.65%{opacity:1;transform:translateY(3px)}16.67%{opacity:1;transform:translateY(0)}100%{opacity:1;transform:translateY(0)}}.k11{animation-name:k11}
+@keyframes k12{0%{opacity:0;transform:translateY(-90px)}15%{opacity:0;transform:translateY(-90px)}16.9%{opacity:1;transform:translateY(3px)}17.92%{opacity:1;transform:translateY(0)}100%{opacity:1;transform:translateY(0)}}.k12{animation-name:k12}
+@keyframes k13{0%{opacity:0;transform:translateY(-90px)}15.83%{opacity:0;transform:translateY(-90px)}17.73%{opacity:1;transform:translateY(3px)}18.75%{opacity:1;transform:translateY(0)}100%{opacity:1;transform:translateY(0)}}.k13{animation-name:k13}
+@keyframes k14{0%{opacity:0}18.75%{opacity:0}22.08%{opacity:1}100%{opacity:1}}.k14{animation-name:k14}
 @media (prefers-reduced-motion:reduce){.a{animation:none!important}}
 </style>
 
-<rect x="1" y="1" width="628" height="438" rx="18" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
-<rect x="32" y="35" width="20" height="20" rx="4.4" fill="#E1141A"/>
-<text x="66" y="54" font-size="26" font-weight="700" fill="#1E0B0C" xml:space="preserve">stats</text>
-<rect x="47" y="368" width="80" height="8" rx="4" fill="#F1E2DD"/>
-<rect x="47" y="343" width="80" height="22" rx="5" fill="#F7C6BF" class="a k0"/>
-<rect x="47" y="318" width="80" height="22" rx="5" fill="#F7C6BF" class="a k1"/>
-<rect x="47" y="293" width="80" height="22" rx="5" fill="#F7C6BF" class="a k2"/>
-<rect x="47" y="268" width="80" height="22" rx="5" fill="#F08A80" class="a k3"/>
-<rect x="47" y="243" width="80" height="22" rx="5" fill="#F08A80" class="a k4"/>
-<rect x="47" y="218" width="80" height="22" rx="5" fill="#E1141A" class="a k5"/>
-<text x="87" y="204" font-size="30" font-weight="700" fill="#1E0B0C" text-anchor="middle" class="a k6" xml:space="preserve">55</text>
-<text x="87" y="402" font-size="20" font-weight="400" fill="#7A5E5A" text-anchor="middle" xml:space="preserve">commits</text>
-<rect x="161" y="368" width="80" height="8" rx="4" fill="#F1E2DD"/>
-<text x="201" y="354" font-size="30" font-weight="700" fill="#1E0B0C" text-anchor="middle" class="a k7" xml:space="preserve">0</text>
-<text x="201" y="402" font-size="20" font-weight="400" fill="#7A5E5A" text-anchor="middle" xml:space="preserve">PRs</text>
-<rect x="275" y="368" width="80" height="8" rx="4" fill="#F1E2DD"/>
-<text x="315" y="354" font-size="30" font-weight="700" fill="#1E0B0C" text-anchor="middle" class="a k8" xml:space="preserve">0</text>
-<text x="315" y="402" font-size="20" font-weight="400" fill="#7A5E5A" text-anchor="middle" xml:space="preserve">issues</text>
-<rect x="389" y="368" width="80" height="8" rx="4" fill="#F1E2DD"/>
-<text x="429" y="354" font-size="30" font-weight="700" fill="#1E0B0C" text-anchor="middle" class="a k9" xml:space="preserve">0</text>
-<text x="429" y="402" font-size="20" font-weight="400" fill="#7A5E5A" text-anchor="middle" xml:space="preserve">stars</text>
-<rect x="503" y="368" width="80" height="8" rx="4" fill="#F1E2DD"/>
-<rect x="503" y="343" width="80" height="22" rx="5" fill="#F7C6BF" class="a k10"/>
-<rect x="503" y="318" width="80" height="22" rx="5" fill="#F7C6BF" class="a k11"/>
-<rect x="503" y="293" width="80" height="22" rx="5" fill="#F7C6BF" class="a k12"/>
-<rect x="503" y="268" width="80" height="22" rx="5" fill="#F08A80" class="a k13"/>
-<text x="543" y="254" font-size="30" font-weight="700" fill="#1E0B0C" text-anchor="middle" class="a k14" xml:space="preserve">14</text>
-<text x="543" y="402" font-size="20" font-weight="400" fill="#7A5E5A" text-anchor="middle" xml:space="preserve">repos</text>
-<text x="315" y="428" font-size="16" font-weight="400" fill="#7A5E5A" text-anchor="middle" xml:space="preserve">all time · 1 follower · log scale</text>
+<rect x="1" y="1" width="628" height="438" rx="18" fill="#F3F7FC" stroke="#D3DFEE" stroke-width="2"/>
+<rect x="32" y="35" width="20" height="20" rx="4.4" fill="#1A5FD6"/>
+<text x="66" y="54" font-size="26" font-weight="700" fill="#0B1420" xml:space="preserve">stats</text>
+<rect x="47" y="368" width="80" height="8" rx="4" fill="#E1EAF5"/>
+<rect x="47" y="343" width="80" height="22" rx="5" fill="#BDD3F7" class="a k0"/>
+<rect x="47" y="318" width="80" height="22" rx="5" fill="#BDD3F7" class="a k1"/>
+<rect x="47" y="293" width="80" height="22" rx="5" fill="#BDD3F7" class="a k2"/>
+<rect x="47" y="268" width="80" height="22" rx="5" fill="#7FA8EE" class="a k3"/>
+<rect x="47" y="243" width="80" height="22" rx="5" fill="#7FA8EE" class="a k4"/>
+<rect x="47" y="218" width="80" height="22" rx="5" fill="#1A5FD6" class="a k5"/>
+<text x="87" y="204" font-size="30" font-weight="700" fill="#0B1420" text-anchor="middle" class="a k6" xml:space="preserve">55</text>
+<text x="87" y="402" font-size="20" font-weight="400" fill="#5A6B80" text-anchor="middle" xml:space="preserve">commits</text>
+<rect x="161" y="368" width="80" height="8" rx="4" fill="#E1EAF5"/>
+<text x="201" y="354" font-size="30" font-weight="700" fill="#0B1420" text-anchor="middle" class="a k7" xml:space="preserve">0</text>
+<text x="201" y="402" font-size="20" font-weight="400" fill="#5A6B80" text-anchor="middle" xml:space="preserve">PRs</text>
+<rect x="275" y="368" width="80" height="8" rx="4" fill="#E1EAF5"/>
+<text x="315" y="354" font-size="30" font-weight="700" fill="#0B1420" text-anchor="middle" class="a k8" xml:space="preserve">0</text>
+<text x="315" y="402" font-size="20" font-weight="400" fill="#5A6B80" text-anchor="middle" xml:space="preserve">issues</text>
+<rect x="389" y="368" width="80" height="8" rx="4" fill="#E1EAF5"/>
+<text x="429" y="354" font-size="30" font-weight="700" fill="#0B1420" text-anchor="middle" class="a k9" xml:space="preserve">0</text>
+<text x="429" y="402" font-size="20" font-weight="400" fill="#5A6B80" text-anchor="middle" xml:space="preserve">stars</text>
+<rect x="503" y="368" width="80" height="8" rx="4" fill="#E1EAF5"/>
+<rect x="503" y="343" width="80" height="22" rx="5" fill="#BDD3F7" class="a k10"/>
+<rect x="503" y="318" width="80" height="22" rx="5" fill="#BDD3F7" class="a k11"/>
+<rect x="503" y="293" width="80" height="22" rx="5" fill="#BDD3F7" class="a k12"/>
+<rect x="503" y="268" width="80" height="22" rx="5" fill="#7FA8EE" class="a k13"/>
+<text x="543" y="254" font-size="30" font-weight="700" fill="#0B1420" text-anchor="middle" class="a k14" xml:space="preserve">14</text>
+<text x="543" y="402" font-size="20" font-weight="400" fill="#5A6B80" text-anchor="middle" xml:space="preserve">repos</text>
+<text x="315" y="428" font-size="16" font-weight="400" fill="#5A6B80" text-anchor="middle" xml:space="preserve">all time · 1 follower · log scale</text>
 </svg>

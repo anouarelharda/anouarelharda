@@ -43,8 +43,8 @@ export function random(seed) {
 const n = (v) => +v.toFixed(2);
 
 export class Card {
-  constructor(width, height, theme, cycle) {
-    Object.assign(this, { width, height, theme, cycle });
+  constructor(width, height, theme, { cycleSeconds: cycle, loop = true }) {
+    Object.assign(this, { width, height, theme, cycle, loop });
     this.body = [];
     this.defs = [];
     this.keyframes = new Map();
@@ -79,9 +79,14 @@ export class Card {
       [t, from],
       ...(mid ? [[t + len * 0.65, mid]] : []),
       [t + len, to],
-      [this.clearAt, to],
-      [this.clearAt + 0.6, from],
-      [this.cycle, from],
+      // Looping cards clear and start over; otherwise they stay finished.
+      ...(this.loop
+        ? [
+            [this.clearAt, to],
+            [this.clearAt + 0.6, from],
+            [this.cycle, from],
+          ]
+        : [[this.cycle, to]]),
     ]);
   }
 
@@ -139,7 +144,7 @@ export class Card {
     const style = [
       ...faces,
       `text{font-family:'JBM',ui-monospace,monospace}`,
-      `.a{transform-box:fill-box;transform-origin:center;animation-duration:${this.cycle}s;animation-timing-function:ease-out;animation-iteration-count:infinite}`,
+      `.a{transform-box:fill-box;transform-origin:center;animation-duration:${this.cycle}s;animation-timing-function:ease-out;animation-iteration-count:${this.loop ? 'infinite' : 1}}`,
       ...animations,
       `@media (prefers-reduced-motion:reduce){.a{animation:none!important}}`,
     ].join('\n');

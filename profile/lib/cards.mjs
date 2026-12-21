@@ -8,7 +8,7 @@ const shortDate = (iso) => `${+iso.slice(8, 10)} ${MONTHS[+iso.slice(5, 7) - 1]}
 const number = (v) => (v >= 10000 ? `${(v / 1000).toFixed(1)}k` : v.toLocaleString('en-US'));
 
 export function header({ config, theme, mode, portrait }) {
-  const card = new Card(1280, 420, theme, config.cycleSeconds);
+  const card = new Card(1280, 420, theme, config);
 
   // Portrait: 40x40. Level 0 is the darkest pixel of the photo, 6 the lightest.
   portrait.forEach((level, i) => {
@@ -77,7 +77,7 @@ export function header({ config, theme, mode, portrait }) {
 
 export function about({ config, theme }) {
   const step = 66;
-  const card = new Card(1280, 118 + config.about.length * step, theme, config.cycleSeconds);
+  const card = new Card(1280, 118 + config.about.length * step, theme, config);
   card.title('git log --graph');
   const lineX = 52;
   config.about.forEach((entry, i) => {
@@ -107,7 +107,7 @@ export function stack({ config, theme }) {
   const tile = 140;
   const gap = 14;
   const rows = Math.ceil(config.stack.length / 8);
-  const card = new Card(1280, 92 + rows * (tile + gap) + 18, theme, config.cycleSeconds);
+  const card = new Card(1280, 92 + rows * (tile + gap) + 18, theme, config);
   card.title('stack');
   config.stack.forEach((item, i) => {
     const x = 31 + (i % 8) * (tile + gap);
@@ -124,7 +124,7 @@ export function stack({ config, theme }) {
 }
 
 export function stats({ config, theme, data }) {
-  const card = new Card(630, 440, theme, config.cycleSeconds);
+  const card = new Card(630, 440, theme, config);
   card.title('stats', 32);
   if (data.sample) card.sampleLabel();
   const s = data.stats;
@@ -161,12 +161,12 @@ export function languageShares(languages) {
   return parts;
 }
 
-export function languages({ config, theme, mode, data }) {
-  const card = new Card(630, 440, theme, config.cycleSeconds);
+export function languages({ config, theme, data }) {
+  const card = new Card(630, 440, theme, config);
   card.title('languages', 32);
   if (data.sample) card.sampleLabel();
   const shares = languageShares(data.languages);
-  const colors = mode === 'light' ? ['#9A0B10', '#E1141A', '#F08A80', '#F7C6BF', '#C9AAA4'] : ['#FF5A5E', '#E1141A', '#9A1218', '#5A0D12', '#5C4446'];
+  const colors = [...theme.squares.slice(1).reverse(), theme.muted];
   const owner = shares.flatMap((s, i) => Array(s.percent).fill(i));
   for (let i = 0; i < 100; i++) {
     const x = 32 + (i % 10) * 33;
@@ -200,15 +200,15 @@ export function streaks(days) {
   return { longest, current: { length: end - start, start: start + 1, end } };
 }
 
-export function streak({ config, theme, mode, data }) {
-  const card = new Card(1280, 290, theme, config.cycleSeconds);
+export function streak({ config, theme, data }) {
+  const card = new Card(1280, 290, theme, config);
   card.title('streak');
   if (data.sample) card.text(204, 52, 'Sample data', { size: 16, fill: theme.muted });
   const { longest, current } = streaks(data.days);
   const offset = data.days.length ? new Date(`${data.days[0].date}T00:00:00Z`).getUTCDay() : 0;
   const pitch = 17;
   const top = 108;
-  const hot = mode === 'light' ? '#1E0B0C' : '#FBF3EC';
+  const hot = theme.text;
   const step = Math.min(0.16, 3 / Math.max(1, longest.length));
   let month = '';
   let labelAt = -99;
@@ -252,14 +252,14 @@ export function streak({ config, theme, mode, data }) {
 }
 
 export function projectsHeading({ config, theme }) {
-  const card = new Card(1280, 90, theme, config.cycleSeconds);
+  const card = new Card(1280, 90, theme, config);
   card.title('projects', 40, 55);
   for (let i = 0; i < 24; i++) card.square(1216 - (23 - i) * 24, 35, 18, theme.squares[Math.min(4, Math.floor(i / 5))], { cls: card.pop(0.2 + i * 0.06) });
   return card;
 }
 
 export function project({ config, theme }, item) {
-  const card = new Card(630, 250, theme, config.cycleSeconds);
+  const card = new Card(630, 250, theme, config);
   for (let i = 0; i < 9; i++) {
     card.square(542 + (i % 3) * 20, 26 + Math.floor(i / 3) * 20, 16, theme.squares[1 + ((i * 2 + item.name.length) % 4)], { cls: card.pop(0.2 + ((i % 3) + Math.floor(i / 3)) * 0.14) });
   }
@@ -281,7 +281,7 @@ export function project({ config, theme }, item) {
 }
 
 export function link({ config, theme }, item) {
-  const card = new Card(300, 88, theme, config.cycleSeconds);
+  const card = new Card(300, 88, theme, config);
   const textWidth = item.name.length * 24 * CHAR;
   const x = (300 - (34 + 16 + textWidth)) / 2;
   card.icon(item.icon, item.fallback, x, 27, 34, theme.squares[3], card.pop(0.3));
@@ -291,7 +291,7 @@ export function link({ config, theme }, item) {
 }
 
 export function footer({ config, theme }) {
-  const card = new Card(1280, 180, theme, config.cycleSeconds);
+  const card = new Card(1280, 180, theme, config);
   const { command, result } = config.footer;
   card.text(40, 58, '$', { size: 26, weight: 700, fill: theme.squares[3] });
   [...command].forEach((c, i) => c !== ' ' && card.text(72 + i * 26 * CHAR, 58, c, { size: 26, cls: card.fade(0.3 + i * 0.05, 0.05) }));

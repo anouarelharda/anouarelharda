@@ -2,7 +2,7 @@
   "username": "anouarelharda",
   "name": "ANOUAR",
   "role": "Embedded systems engineer who builds IoT, electronics and full-stack projects",
-  "location": "Brest, France",
+  "location": "France",
 
   "photo": {
     "path": "profile/photo.jpg",
@@ -80,24 +80,25 @@
 
   "footer": { "command": "git push origin main", "result": "Everything up-to-date" },
 
+  "loop": false,
   "cycleSeconds": 12,
 
   "colors": {
     "light": {
-      "card": "#FBF3EC",
-      "border": "#EAD3CC",
-      "text": "#1E0B0C",
-      "muted": "#7A5E5A",
-      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
-      "portrait": ["#4A0508", "#7C080D", "#9A0B10", "#E1141A", "#F08A80", "#F7C6BF", "#F9D9D4"]
+      "card": "#F3F7FC",
+      "border": "#D3DFEE",
+      "text": "#0B1420",
+      "muted": "#5A6B80",
+      "squares": ["#E1EAF5", "#BDD3F7", "#7FA8EE", "#1A5FD6", "#0C3A8F"],
+      "portrait": ["#041A45", "#08286A", "#0C3A8F", "#1A5FD6", "#7FA8EE", "#BDD3F7", "#D6E4FB"]
     },
     "dark": {
-      "card": "#140A0B",
-      "border": "#2E1A1C",
-      "text": "#FBF3EC",
-      "muted": "#A98F8B",
-      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
-      "portrait": ["#34100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E", "#FF9C9E", "#FFD9D9"]
+      "card": "#0A0E16",
+      "border": "#1A2436",
+      "text": "#F3F7FC",
+      "muted": "#8B9BB4",
+      "squares": ["#0F1826", "#0D2A5A", "#12439A", "#2F74E8", "#62A0FF"],
+      "portrait": ["#0F2140", "#0D2A5A", "#12439A", "#2F74E8", "#62A0FF", "#A0C6FF", "#D9E9FF"]
     }
   }
 }
