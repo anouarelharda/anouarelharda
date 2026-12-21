@@ -1,0 +1,103 @@
+{
+  "username": "anouarelharda",
+  "name": "ANOUAR",
+  "role": "Embedded systems engineer who builds IoT, electronics and full-stack projects",
+  "location": "Brest, France",
+
+  "photo": {
+    "path": "profile/photo.jpg",
+    "crop": null,
+    "backgroundTolerance": 42
+  },
+
+  "about": [
+    { "message": "working on Suitehold, a full-stack side project", "date": "today" },
+    { "message": "learning RTOS and Edge AI", "date": "this week" },
+    { "message": "shipped a low-cost optical turbidimeter prototype at IFREMER", "date": "2025" },
+    { "message": "started the embedded systems engineering degree at ENIB", "date": "2023" }
+  ],
+
+  "stack": [
+    { "name": "C", "icon": "c" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "Rust", "icon": "rust" },
+    { "name": "Python", "icon": "python" },
+    { "name": "STM32", "icon": "stmicroelectronics" },
+    { "name": "ESP32", "icon": "espressif" },
+    { "name": "Raspberry Pi", "icon": "raspberrypi" },
+    { "name": "FreeRTOS", "icon": "freertos", "fallback": "tasks" },
+    { "name": "Embedded Linux", "icon": "linux" },
+    { "name": "ROS 2", "icon": "ros" },
+    { "name": "MQTT", "icon": "mqtt" },
+    { "name": "KiCad", "icon": "kicad" },
+    { "name": "MATLAB", "icon": "matlab", "fallback": "wave" },
+    { "name": "Git", "icon": "git" },
+    { "name": "React", "icon": "react" },
+    { "name": "Android", "icon": "android" }
+  ],
+
+  "projects": [
+    {
+      "name": "Projet_CM33",
+      "url": "https://github.com/anouarelharda/Projet_CM33",
+      "description": "Embedded project on a Cortex-M33 microcontroller.",
+      "language": "C",
+      "languageColor": "#555555",
+      "tags": ["embedded", "STM32", "firmware"]
+    },
+    {
+      "name": "TSL2561-library",
+      "url": "https://github.com/anouarelharda/TSL2561-library",
+      "description": "I2C driver for the TSL2561 light sensor.",
+      "language": "C",
+      "languageColor": "#555555",
+      "tags": ["driver", "I2C", "sensor"]
+    },
+    {
+      "name": "MPU60X0_Library",
+      "url": "https://github.com/anouarelharda/MPU60X0_Library",
+      "description": "Driver library for MPU-60X0 motion sensors.",
+      "language": "C",
+      "languageColor": "#555555",
+      "tags": ["driver", "IMU", "sensor"]
+    },
+    {
+      "name": "Fingerprint_Library",
+      "url": "https://github.com/anouarelharda/Fingerprint_Library",
+      "description": "Library for fingerprint sensor modules.",
+      "language": "C++",
+      "languageColor": "#F34B7D",
+      "tags": ["library", "biometrics", "embedded"]
+    }
+  ],
+
+  "links": [
+    { "name": "Website", "url": "https://resume.anouarelharda.com", "icon": null, "fallback": "globe" },
+    { "name": "GitHub", "url": "https://github.com/anouarelharda", "icon": "github" },
+    { "name": "LinkedIn", "url": "https://www.linkedin.com/in/a-elharda/", "icon": "linkedin", "fallback": "linkedin" },
+    { "name": "Email", "url": "mailto:elharda.anouar@gmail.com", "icon": null, "fallback": "mail" }
+  ],
+
+  "footer": { "command": "git push origin main", "result": "Everything up-to-date" },
+
+  "cycleSeconds": 12,
+
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "portrait": ["#4A0508", "#7C080D", "#9A0B10", "#E1141A", "#F08A80", "#F7C6BF", "#F9D9D4"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "portrait": ["#34100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E", "#FF9C9E", "#FFD9D9"]
+    }
+  }
+}
